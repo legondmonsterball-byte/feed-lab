@@ -1,11 +1,27 @@
 [
  {
+  "id": "uFIzuaRs9xY",
+  "title": "노동은 투자를 이길 수 없다",
+  "channel": "머니코믹스",
+  "field": "경제",
+  "publishedAt": "2026-12-31T08:00:09+00:00",
+  "fetchedAt": "2026-12-31T17:00:18Z"
+ },
+ {
+  "id": "HQkmSfuNd4E",
+  "title": "가치투자는 없어요",
+  "channel": "머니코믹스",
+  "field": "경제",
+  "publishedAt": "2026-12-31T02:48:43+00:00",
+  "fetchedAt": "2026-12-31T17:00:18Z"
+ },
+ {
   "id": "yfPLeRt6NKw",
   "title": "대주주 1주 = 소액주주 1주",
   "channel": "머니코믹스",
   "field": "경제",
   "publishedAt": "2026-12-30T08:00:39+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "HjdHBNm5fe4",
@@ -13,7 +29,7 @@
   "channel": "머니코믹스",
   "field": "경제",
   "publishedAt": "2026-12-30T03:00:01+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "-YBxxZSWw68",
@@ -21,7 +37,7 @@
   "channel": "머니코믹스",
   "field": "경제",
   "publishedAt": "2026-12-29T07:55:05+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "nj37kUh2XR0",
@@ -29,7 +45,7 @@
   "channel": "머니코믹스",
   "field": "경제",
   "publishedAt": "2026-12-28T08:00:18+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "pqq8pvb1WOg",
@@ -37,7 +53,7 @@
   "channel": "머니코믹스",
   "field": "경제",
   "publishedAt": "2026-12-26T08:00:36+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "7E7MLpAIIxk",
@@ -45,7 +61,7 @@
   "channel": "머니코믹스",
   "field": "경제",
   "publishedAt": "2026-12-26T03:00:28+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "vCNuWrmPPKU",
@@ -53,23 +69,7 @@
   "channel": "머니코믹스",
   "field": "경제",
   "publishedAt": "2026-12-25T08:00:34+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
- },
- {
-  "id": "3A0_K8TygvA",
-  "title": "니황 주식 접습니다 (아님)",
-  "channel": "머니코믹스",
-  "field": "경제",
-  "publishedAt": "2026-12-24T08:41:25+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
- },
- {
-  "id": "hHdptwYBs7M",
-  "title": "배균 시청 금지",
-  "channel": "머니코믹스",
-  "field": "경제",
-  "publishedAt": "2026-12-24T07:17:10+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "iyqXM9ygx34",
@@ -77,7 +77,7 @@
   "channel": "지식한입",
   "field": "경제",
   "publishedAt": "2026-12-11T08:00:15+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "IihLoDddrs0",
@@ -85,7 +85,7 @@
   "channel": "지식한입",
   "field": "경제",
   "publishedAt": "2026-12-10T08:00:31+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "Gu7dhejZ0aE",
@@ -93,7 +93,7 @@
   "channel": "지식한입",
   "field": "경제",
   "publishedAt": "2026-12-09T08:00:21+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "lGjPoGc4HmA",
@@ -101,7 +101,7 @@
   "channel": "지식한입",
   "field": "경제",
   "publishedAt": "2026-12-08T08:00:15+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "R-s3MNptOJo",
@@ -109,7 +109,7 @@
   "channel": "지식한입",
   "field": "경제",
   "publishedAt": "2026-12-04T08:30:29+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "ZjiQxJzVVbU",
@@ -117,7 +117,7 @@
   "channel": "지식한입",
   "field": "경제",
   "publishedAt": "2026-11-27T08:00:31+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "kpxcH5Yl5Rk",
@@ -125,7 +125,23 @@
   "channel": "지식한입",
   "field": "경제",
   "publishedAt": "2026-11-24T08:00:20+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
+ },
+ {
+  "id": "Cn-aaLfQwEw",
+  "title": "AI가 뇌 수술을 스스로 거부했다고?!",
+  "channel": "안될과학",
+  "field": "과학",
+  "publishedAt": "2026-12-31T07:00:25+00:00",
+  "fetchedAt": "2026-12-31T17:00:18Z"
+ },
+ {
+  "id": "1j1mmrKw7v0",
+  "title": "해킹 시연 영상 하나에 웹사이트들이 문을 닫았다고?!",
+  "channel": "안될과학",
+  "field": "과학",
+  "publishedAt": "2026-12-31T02:00:06+00:00",
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "H9724Umc9N4",
@@ -133,7 +149,7 @@
   "channel": "안될과학",
   "field": "과학",
   "publishedAt": "2026-12-30T07:00:09+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "MXFmZJQtxJU",
@@ -141,7 +157,7 @@
   "channel": "안될과학",
   "field": "과학",
   "publishedAt": "2026-12-30T02:00:08+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "mZ0AUz6hCEg",
@@ -149,7 +165,7 @@
   "channel": "안될과학",
   "field": "과학",
   "publishedAt": "2026-12-29T08:15:53+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "JCwO_jcKvNQ",
@@ -157,7 +173,7 @@
   "channel": "안될과학",
   "field": "과학",
   "publishedAt": "2026-12-29T02:00:11+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "-wD99PMedqY",
@@ -165,7 +181,7 @@
   "channel": "안될과학",
   "field": "과학",
   "publishedAt": "2026-12-28T02:00:35+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "6w3BNklY1lg",
@@ -173,23 +189,7 @@
   "channel": "안될과학",
   "field": "과학",
   "publishedAt": "2026-12-27T11:00:30+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
- },
- {
-  "id": "Eu4FSBLuPyI",
-  "title": "AI를 활용하는 능력도 시험으로 평가한다고?!",
-  "channel": "안될과학",
-  "field": "과학",
-  "publishedAt": "2026-12-27T02:00:32+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
- },
- {
-  "id": "IAGFePPppac",
-  "title": "AI 시대에도 암기가 중요한 이유?!",
-  "channel": "안될과학",
-  "field": "과학",
-  "publishedAt": "2026-12-26T02:00:20+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "2rXD0BaeTD0",
@@ -197,7 +197,7 @@
   "channel": "사물궁이 잡학지식",
   "field": "과학",
   "publishedAt": "2026-12-29T09:01:30+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "GlxLowcDbTM",
@@ -205,7 +205,7 @@
   "channel": "사물궁이 잡학지식",
   "field": "과학",
   "publishedAt": "2026-12-27T09:03:11+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "5Auc30kpK6U",
@@ -213,7 +213,7 @@
   "channel": "사물궁이 잡학지식",
   "field": "과학",
   "publishedAt": "2026-12-24T09:01:16+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "uqyxz0qfs38",
@@ -221,7 +221,7 @@
   "channel": "사물궁이 잡학지식",
   "field": "과학",
   "publishedAt": "2026-12-22T09:15:33+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "BkSGX7H-s_s",
@@ -229,7 +229,7 @@
   "channel": "사물궁이 잡학지식",
   "field": "과학",
   "publishedAt": "2026-12-15T09:10:29+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "MpWPmg3Y0mU",
@@ -237,7 +237,7 @@
   "channel": "사물궁이 잡학지식",
   "field": "과학",
   "publishedAt": "2026-12-13T09:13:07+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "VLkyESQ6J9Q",
@@ -245,7 +245,7 @@
   "channel": "사물궁이 잡학지식",
   "field": "과학",
   "publishedAt": "2026-12-10T09:29:52+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "COrlR0kUsQM",
@@ -253,7 +253,7 @@
   "channel": "사물궁이 잡학지식",
   "field": "과학",
   "publishedAt": "2026-12-06T10:04:17+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "KmHMxRMCHw4",
@@ -261,71 +261,7 @@
   "channel": "사물궁이 잡학지식",
   "field": "과학",
   "publishedAt": "2026-12-01T09:21:30+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
- },
- {
-  "id": "cBWTiN1h4Jc",
-  "title": "크리스마스 선물로 따뜻한 기부 소식을 가져왔어요.",
-  "channel": "최태성 1TV",
-  "field": "역사",
-  "publishedAt": "2026-12-24T23:30:34+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
- },
- {
-  "id": "B6HUcU1vBO8",
-  "title": "[81회 한능검] 합격 별님들을 위한 이벤트",
-  "channel": "최태성 1TV",
-  "field": "역사",
-  "publishedAt": "2026-12-24T05:44:24+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
- },
- {
-  "id": "OyhNTaUsrKk",
-  "title": "[별님들 덕분♥]  별님들과 함께 만든 최태성1TV 70만.축하축하 🎉",
-  "channel": "최태성 1TV",
-  "field": "역사",
-  "publishedAt": "2026-12-22T01:45:51+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
- },
- {
-  "id": "yzdC609I19k",
-  "title": "한 달에 딱 한 번만 자식을 만날 수 있다면? | 편견을 넘어선 소록도의 기록",
-  "channel": "최태성 1TV",
-  "field": "역사",
-  "publishedAt": "2026-12-18T04:00:04+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
- },
- {
-  "id": "jO8NGV406Ik",
-  "title": "★ 큰별쌤 인스타그램 팔로워가 🎉10만 명🎉을 넘었습니다!",
-  "channel": "최태성 1TV",
-  "field": "역사",
-  "publishedAt": "2026-12-10T11:00:01+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
- },
- {
-  "id": "aY1tosZRckM",
-  "title": "⭐ 큰별쌤의 3D 국가유산 기출특강_서울 원각사지 10층 석탑",
-  "channel": "최태성 1TV",
-  "field": "역사",
-  "publishedAt": "2026-12-09T11:56:15+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
- },
- {
-  "id": "Ye0iB89pj0Y",
-  "title": "⭐ 큰별쌤의 3D 국가유산 기출특강_개성 경천사지 10층 석탑",
-  "channel": "최태성 1TV",
-  "field": "역사",
-  "publishedAt": "2026-12-09T11:56:11+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
- },
- {
-  "id": "MiODRKh8FXU",
-  "title": "⭐ 큰별쌤의 3D 국가유산 기출특강_경주 분황사 모전 석탑",
-  "channel": "최태성 1TV",
-  "field": "역사",
-  "publishedAt": "2026-12-09T11:56:06+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "RmKa1HEeFwM",
@@ -333,7 +269,7 @@
   "channel": "두선생의 역사공장",
   "field": "역사",
   "publishedAt": "2026-12-31T00:22:45+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "WcjhWBtFAYM",
@@ -341,7 +277,7 @@
   "channel": "두선생의 역사공장",
   "field": "역사",
   "publishedAt": "2026-12-30T00:07:06+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "KDoEQuNj3kc",
@@ -349,7 +285,7 @@
   "channel": "두선생의 역사공장",
   "field": "역사",
   "publishedAt": "2026-12-27T23:54:27+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "M0f0W7yDyo0",
@@ -357,7 +293,7 @@
   "channel": "두선생의 역사공장",
   "field": "역사",
   "publishedAt": "2026-12-26T08:56:13+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "d2vbPzpiSFE",
@@ -365,7 +301,7 @@
   "channel": "두선생의 역사공장",
   "field": "역사",
   "publishedAt": "2026-12-24T07:43:16+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "8x8TxeJ9Um0",
@@ -373,7 +309,7 @@
   "channel": "두선생의 역사공장",
   "field": "역사",
   "publishedAt": "2026-12-22T04:53:07+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "ukl1fkkKTDw",
@@ -381,7 +317,7 @@
   "channel": "두선생의 역사공장",
   "field": "역사",
   "publishedAt": "2026-12-21T07:17:09+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "2S9wbAIGZBk",
@@ -389,7 +325,7 @@
   "channel": "두선생의 역사공장",
   "field": "역사",
   "publishedAt": "2026-12-20T00:30:16+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "3lPzsDUyFEY",
@@ -397,7 +333,7 @@
   "channel": "두선생의 역사공장",
   "field": "역사",
   "publishedAt": "2026-12-18T05:30:35+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "ZPYLPm6AV-Q",
@@ -405,7 +341,7 @@
   "channel": "두선생의 역사공장",
   "field": "역사",
   "publishedAt": "2026-12-14T07:48:39+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "fO4ARsc7cho",
@@ -413,7 +349,7 @@
   "channel": "두선생의 역사공장",
   "field": "역사",
   "publishedAt": "2026-12-13T01:57:25+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "y7V72VE-9Ts",
@@ -421,7 +357,15 @@
   "channel": "두선생의 역사공장",
   "field": "역사",
   "publishedAt": "2026-12-11T13:05:01+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
+ },
+ {
+  "id": "paI8_G5gAG8",
+  "title": "독립운동가를 노린 조선인들",
+  "channel": "히스토랑 역사맛집",
+  "field": "역사",
+  "publishedAt": "2026-12-31T12:00:28+00:00",
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "lOqAEDwstNA",
@@ -429,7 +373,7 @@
   "channel": "히스토랑 역사맛집",
   "field": "역사",
   "publishedAt": "2026-12-30T12:00:04+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "yVu1fyGZgC4",
@@ -437,7 +381,7 @@
   "channel": "히스토랑 역사맛집",
   "field": "역사",
   "publishedAt": "2026-12-29T12:00:17+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "S90Wez1-NOw",
@@ -445,7 +389,7 @@
   "channel": "히스토랑 역사맛집",
   "field": "역사",
   "publishedAt": "2026-12-28T12:00:14+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "F-RnJpUDjj8",
@@ -453,7 +397,7 @@
   "channel": "히스토랑 역사맛집",
   "field": "역사",
   "publishedAt": "2026-12-27T12:00:27+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "CMssHdtgJmQ",
@@ -461,7 +405,7 @@
   "channel": "히스토랑 역사맛집",
   "field": "역사",
   "publishedAt": "2026-12-26T12:00:21+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "oFTN5n_Ddok",
@@ -469,7 +413,7 @@
   "channel": "히스토랑 역사맛집",
   "field": "역사",
   "publishedAt": "2026-12-25T12:00:37+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "l5Yxc7goy2Y",
@@ -477,7 +421,7 @@
   "channel": "히스토랑 역사맛집",
   "field": "역사",
   "publishedAt": "2026-12-24T12:00:25+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "oTmgVtoFw8s",
@@ -485,7 +429,7 @@
   "channel": "히스토랑 역사맛집",
   "field": "역사",
   "publishedAt": "2026-12-22T10:00:12+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "emNaXdepzXE",
@@ -493,7 +437,7 @@
   "channel": "히스토랑 역사맛집",
   "field": "역사",
   "publishedAt": "2026-12-21T01:05:03+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "bn1LnUDjjvo",
@@ -501,7 +445,7 @@
   "channel": "히스토랑 역사맛집",
   "field": "역사",
   "publishedAt": "2026-12-20T09:05:21+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "ZrIJwvszVfM",
@@ -509,7 +453,7 @@
   "channel": "히스토랑 역사맛집",
   "field": "역사",
   "publishedAt": "2026-12-19T08:05:27+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "1T3GZZ0_wOQ",
@@ -517,7 +461,7 @@
   "channel": "히스토랑 역사맛집",
   "field": "역사",
   "publishedAt": "2026-12-18T07:15:17+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "RvqDp6KGu5A",
@@ -525,15 +469,47 @@
   "channel": "히스토랑 역사맛집",
   "field": "역사",
   "publishedAt": "2026-12-17T07:05:01+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
-  "id": "SA3HKVLxSto",
-  "title": "왕의 첫사랑 vs 대비가 점찍은 며느리의 기싸움",
-  "channel": "히스토랑 역사맛집",
-  "field": "역사",
-  "publishedAt": "2026-12-16T01:05:17+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "id": "gp4WH-esUx8",
+  "title": "모션그래픽까지 잡아먹은 에이전트 스킬 등장 ㄷㄷ",
+  "channel": "조코딩",
+  "field": "IT",
+  "publishedAt": "2026-12-31T11:00:30+00:00",
+  "fetchedAt": "2026-12-31T17:00:18Z"
+ },
+ {
+  "id": "yf4g0BcQ3xg",
+  "title": "2027년엔 노트북에서 페이블 5 돌린다?",
+  "channel": "조코딩",
+  "field": "IT",
+  "publishedAt": "2026-12-31T09:30:09+00:00",
+  "fetchedAt": "2026-12-31T17:00:18Z"
+ },
+ {
+  "id": "wGcSoQtF7Zw",
+  "title": "구글이 공개한 사기급 연구용 스킬 ㄷㄷ",
+  "channel": "조코딩",
+  "field": "IT",
+  "publishedAt": "2026-12-31T08:00:38+00:00",
+  "fetchedAt": "2026-12-31T17:00:18Z"
+ },
+ {
+  "id": "-D_CRGn6VJc",
+  "title": "Figure, 로봇 400대 학습장 'The Loop' 공개",
+  "channel": "조코딩",
+  "field": "IT",
+  "publishedAt": "2026-12-31T06:30:09+00:00",
+  "fetchedAt": "2026-12-31T17:00:18Z"
+ },
+ {
+  "id": "0G4jQlSH5kk",
+  "title": "AI 디바이스를 직접 만들 수 있다??",
+  "channel": "조코딩",
+  "field": "IT",
+  "publishedAt": "2026-12-31T05:00:18+00:00",
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "KaNmgPu2v7g",
@@ -541,7 +517,7 @@
   "channel": "조코딩",
   "field": "IT",
   "publishedAt": "2026-12-30T11:00:00+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "IhgkEAgYRDg",
@@ -549,7 +525,7 @@
   "channel": "조코딩",
   "field": "IT",
   "publishedAt": "2026-12-30T09:30:25+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "xwVBY6ke24c",
@@ -557,7 +533,7 @@
   "channel": "조코딩",
   "field": "IT",
   "publishedAt": "2026-12-30T09:00:14+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "ktcR7Z249Sc",
@@ -565,7 +541,7 @@
   "channel": "조코딩",
   "field": "IT",
   "publishedAt": "2026-12-30T08:00:21+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "qPK71bjn0nc",
@@ -573,7 +549,7 @@
   "channel": "조코딩",
   "field": "IT",
   "publishedAt": "2026-12-30T06:30:25+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "byy8DEXD3lw",
@@ -581,7 +557,7 @@
   "channel": "조코딩",
   "field": "IT",
   "publishedAt": "2026-12-30T05:00:31+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "Yp9mTnc_VUI",
@@ -589,7 +565,7 @@
   "channel": "조코딩",
   "field": "IT",
   "publishedAt": "2026-12-29T09:30:07+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "BBtgjet1wC8",
@@ -597,7 +573,7 @@
   "channel": "조코딩",
   "field": "IT",
   "publishedAt": "2026-12-29T08:00:05+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "PUKo4lU9C78",
@@ -605,31 +581,15 @@
   "channel": "조코딩",
   "field": "IT",
   "publishedAt": "2026-12-29T06:30:50+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
-  "id": "kKHwA1cu4CE",
-  "title": "미쳐버린 성능을 자랑하는 GPT 미공개 모델 ㄷㄷ",
-  "channel": "조코딩",
+  "id": "p9w92K9fA44",
+  "title": "성능을 포기하고 용량을 늘린 SSD, 어디에 쓸까?",
+  "channel": "안될공학",
   "field": "IT",
-  "publishedAt": "2026-12-29T05:00:25+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
- },
- {
-  "id": "eGi28kI98go",
-  "title": "애플워치, 갤럭시 워치가 있다면 AI 녹음기 사지마세요!",
-  "channel": "조코딩",
-  "field": "IT",
-  "publishedAt": "2026-12-28T09:00:12+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
- },
- {
-  "id": "RB-3kWT9LsQ",
-  "title": "제대로 AI 쓰는 법을 배워야하는 이유",
-  "channel": "조코딩",
-  "field": "IT",
-  "publishedAt": "2026-12-26T11:00:04+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "publishedAt": "2026-12-31T08:00:27+00:00",
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "FVD39YVQA-M",
@@ -637,7 +597,7 @@
   "channel": "안될공학",
   "field": "IT",
   "publishedAt": "2026-12-30T08:00:15+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "IIdAQwdxPG4",
@@ -645,7 +605,7 @@
   "channel": "안될공학",
   "field": "IT",
   "publishedAt": "2026-12-29T08:00:33+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "p0rmMg3EYno",
@@ -653,7 +613,7 @@
   "channel": "안될공학",
   "field": "IT",
   "publishedAt": "2026-12-28T08:00:04+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "z3TE0_DzYQA",
@@ -661,7 +621,7 @@
   "channel": "안될공학",
   "field": "IT",
   "publishedAt": "2026-12-27T08:00:35+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "GSR3Opb0aYU",
@@ -669,7 +629,7 @@
   "channel": "안될공학",
   "field": "IT",
   "publishedAt": "2026-12-26T08:00:19+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "7HePUBdKuBI",
@@ -677,7 +637,7 @@
   "channel": "안될공학",
   "field": "IT",
   "publishedAt": "2026-12-25T08:00:11+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "aAsXna8j-Gs",
@@ -685,7 +645,7 @@
   "channel": "안될공학",
   "field": "IT",
   "publishedAt": "2026-12-24T08:00:14+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "8u77qS02b-c",
@@ -693,7 +653,7 @@
   "channel": "안될공학",
   "field": "IT",
   "publishedAt": "2026-12-23T08:00:14+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "HUxboScnl-c",
@@ -701,15 +661,7 @@
   "channel": "안될공학",
   "field": "IT",
   "publishedAt": "2026-12-22T08:00:18+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
- },
- {
-  "id": "r9MBSP8wtF8",
-  "title": "그림판으로 모나리자를 그려달라고 했더니… (GPT-6.3 Astra)",
-  "channel": "안될공학",
-  "field": "IT",
-  "publishedAt": "2026-12-21T03:23:33+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "TKpr42DFp34",
@@ -717,7 +669,7 @@
   "channel": "정신과의사 정우열",
   "field": "심리",
   "publishedAt": "2026-12-28T11:00:36+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "gkh_NxCj6fI",
@@ -725,7 +677,7 @@
   "channel": "정신과의사 정우열",
   "field": "심리",
   "publishedAt": "2026-12-28T11:00:32+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "VZUqcfcAJ8w",
@@ -733,7 +685,7 @@
   "channel": "정신과의사 정우열",
   "field": "심리",
   "publishedAt": "2026-12-28T11:00:13+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "p6lGbzz8Aik",
@@ -741,7 +693,7 @@
   "channel": "정신과의사 정우열",
   "field": "심리",
   "publishedAt": "2026-12-28T11:00:11+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "VCkx5T0kCbI",
@@ -749,7 +701,7 @@
   "channel": "정신과의사 정우열",
   "field": "심리",
   "publishedAt": "2026-12-28T11:00:01+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "FTltRyxD_T8",
@@ -757,7 +709,7 @@
   "channel": "정신과의사 정우열",
   "field": "심리",
   "publishedAt": "2026-12-27T13:20:32+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "14t20s9aH4I",
@@ -765,7 +717,7 @@
   "channel": "정신과의사 정우열",
   "field": "심리",
   "publishedAt": "2026-12-27T13:19:25+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "-gu8mhY8KEI",
@@ -773,7 +725,7 @@
   "channel": "정신과의사 정우열",
   "field": "심리",
   "publishedAt": "2026-12-27T13:18:18+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "W-nGyqkHc4E",
@@ -781,7 +733,7 @@
   "channel": "정신과의사 정우열",
   "field": "심리",
   "publishedAt": "2026-12-27T13:17:11+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "dtWSD5P6Cr8",
@@ -789,7 +741,7 @@
   "channel": "정신과의사 정우열",
   "field": "심리",
   "publishedAt": "2026-12-27T13:15:50+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "CR36ifKYWMw",
@@ -797,7 +749,7 @@
   "channel": "정신과의사 정우열",
   "field": "심리",
   "publishedAt": "2026-12-24T03:21:43+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "AXyfRiiQ_tM",
@@ -805,7 +757,7 @@
   "channel": "정신과의사 정우열",
   "field": "심리",
   "publishedAt": "2026-12-24T03:20:33+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "9dUwKt26GFA",
@@ -813,7 +765,7 @@
   "channel": "정신과의사 정우열",
   "field": "심리",
   "publishedAt": "2026-12-24T03:19:26+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "a8rYFwrGAVE",
@@ -821,7 +773,7 @@
   "channel": "장동선의 궁금한 뇌",
   "field": "심리",
   "publishedAt": "2026-12-04T08:00:03+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  },
  {
   "id": "euOQrG3U42U",
@@ -829,6 +781,6 @@
   "channel": "장동선의 궁금한 뇌",
   "field": "심리",
   "publishedAt": "2026-11-11T10:00:20+00:00",
-  "fetchedAt": "2026-12-31T01:29:50Z"
+  "fetchedAt": "2026-12-31T17:00:18Z"
  }
 ]
